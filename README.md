@@ -1,6 +1,24 @@
+# Ahmed Gamal — .NET Backend & Full-Stack Developer
+
+C# · ASP.NET Core · SQL Server · REST APIs · Python automation · Egypt
+
+**Portfolio:** https://aga7474.github.io/
+**LinkedIn:** https://www.linkedin.com/in/ahmed-swe
+**Guru:** https://www.guru.com/freelancers/ahmedgamaldev
+
 # 💫 About Me:
 Computer Science graduate with a passion for .NET development and strong problem-solving skills. Experienced in building full-stack web applications using modern .NET technologies. Eager to contribute innovative and efficient software solutions that make a real impact.
 
+
+## 🧩 What I work on
+- ASP.NET Core MVC web apps with pages, forms and login
+- REST APIs with CRUD endpoints on ASP.NET Core
+- SQL Server queries, stored procedures and schema design (ERD)
+- C# / .NET desktop and console applications
+- Python automation and scraping
+- Responsive websites and landing pages
+
+Open to freelance projects and full-time backend work. Fastest way to reach me: https://wa.me/201064937645
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/AGA7474) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-swe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmedgma1234512345@gmail.com) 
