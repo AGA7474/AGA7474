@@ -4,7 +4,6 @@ C# · ASP.NET Core · SQL Server · REST APIs · Python automation · Egypt
 
 **Portfolio:** https://aga7474.github.io/
 **LinkedIn:** https://www.linkedin.com/in/ahmed-swe
-**Guru:** https://www.guru.com/freelancers/ahmedgamaldev
 
 # 💫 About Me:
 Computer Science graduate with a passion for .NET development and strong problem-solving skills. Experienced in building full-stack web applications using modern .NET technologies. Eager to contribute innovative and efficient software solutions that make a real impact.
